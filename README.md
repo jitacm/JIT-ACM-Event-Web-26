@@ -152,3 +152,5 @@ The website is continuously deployed to **Vercel** via GitHub integration on pus
 ## License & Credits
 
 Maintained by the JIT ACM Student Chapter.
+
+rohan
